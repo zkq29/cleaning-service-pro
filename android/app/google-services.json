@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1085373955952",
+    "project_id": "cleaning-service-pro",
+    "storage_bucket": "cleaning-service-pro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085373955952:android:bf4e264b849d040c2819b5",
+        "android_client_info": {
+          "package_name": "com.example.cleaning_service_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfxp3hGgTcDLgGiqP9TOGpV3hLwA9nhyM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
